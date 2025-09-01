@@ -1,0 +1,10 @@
+.helloWorldContainer {
+    background-color: #333;
+    border: 1px solid #f11;
+}
+
+.helloWorldContent {
+    color: #fff;
+    background-color: #33f;
+    margin: 0;
+}

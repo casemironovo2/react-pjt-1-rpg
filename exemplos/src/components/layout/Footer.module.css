@@ -1,0 +1,19 @@
+.foot {
+    margin-top: 40px;
+}
+
+.social_list {
+    list-style: none;
+    display: flex; /* deixar um do lado do outro*/
+    justify-content: center; /* centralização horizontal */
+    align-items: center; /* centralização vertical */
+}
+
+.social_list li {
+    margin: 0 1em;
+}
+
+.social_list svg {
+    font-size: 2.5em;
+    cursor: pointer;
+}

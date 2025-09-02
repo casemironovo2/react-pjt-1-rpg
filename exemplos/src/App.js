@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route} from "react-router-dom";
 import Page1 from "./Page1";
 import Page2 from "./Page2";
 import Page3 from "./Page3";
@@ -7,6 +7,8 @@ import Page5 from "./Page5";
 
 import logo from './logo.svg';
 import './App.css';
+import Navbar from "./components/layout/Navbar";
+import Footer from "./components/layout/Footer";
 
 
 function App() {
@@ -14,13 +16,7 @@ function App() {
   return (
     <Router>
       {/* Menu de navegação */}
-      <nav style={{ marginBottom: "20px" }}>
-        <Link to="/Page1" style={{ marginRight: "10px" }}>Page1</Link>
-        <Link to="/Page2" style={{ marginRight: "10px" }}>Page2</Link>
-        <Link to="/Page3" style={{ marginRight: "10px" }}>Page3</Link>
-        <Link to="/Page4" style={{ marginRight: "10px" }}>Page4</Link>
-        <Link to="/Page5" style={{ marginRight: "10px" }}>Page5</Link>
-      </nav>
+      <Navbar /> {/* Barra de Navegação fica fora, é carregado como componente para ficar mais organizado */}
 
       {/* Rotas da aplicação */}
       <Routes>
@@ -30,6 +26,7 @@ function App() {
         <Route path="/Page4" element={<Page4 />} />
         <Route path="/Page5" element={<Page5 />} />
       </Routes>
+      <Footer /> {/* Rodapé fica fora, é carregado como componente para ficar mais organizado */}
     </Router>
   );
 }
